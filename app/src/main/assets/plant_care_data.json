@@ -1,0 +1,93 @@
+{
+  "default": {
+    "wateringFrequency": 7,
+    "fertilizingFrequency": 30,
+    "pruningFrequency": 90,
+    "wateringPoints": 10,
+    "fertilizingPoints": 15,
+    "pruningPoints": 12
+  },
+
+  "species:monstera deliciosa": {
+    "wateringFrequency": 10,
+    "fertilizingFrequency": 45,
+    "pruningFrequency": 180,
+    "wateringPoints": 15,
+    "fertilizingPoints": 20,
+    "pruningPoints": 15
+  },
+  "species:ficus lyrata": {
+    "wateringFrequency": 14,
+    "fertilizingFrequency": 30,
+    "pruningFrequency": 365,
+    "wateringPoints": 20,
+    "fertilizingPoints": 20,
+    "pruningPoints": 10
+  },
+  "species:sansevieria trifasciata": {
+    "wateringFrequency": 21,
+    "fertilizingFrequency": 60,
+    "pruningFrequency": 0,
+    "wateringPoints": 10,
+    "fertilizingPoints": 10,
+    "pruningPoints": 0
+  },
+
+  "genus:ficus": {
+    "wateringFrequency": 12,
+    "fertilizingFrequency": 40,
+    "pruningFrequency": 180,
+    "wateringPoints": 15,
+    "fertilizingPoints": 15,
+    "pruningPoints": 20
+  },
+  "genus:philodendron": {
+    "wateringFrequency": 8,
+    "fertilizingFrequency": 30,
+    "pruningFrequency": 120,
+    "wateringPoints": 12,
+    "fertilizingPoints": 18,
+    "pruningPoints": 15
+  },
+
+  "family:cactaceae": {
+    "wateringFrequency": 25,
+    "fertilizingFrequency": 90,
+    "pruningFrequency": 0,
+    "wateringPoints": 8,
+    "fertilizingPoints": 10,
+    "pruningPoints": 0
+  },
+  "family:araceae": {
+    "wateringFrequency": 9,
+    "fertilizingFrequency": 35,
+    "pruningFrequency": 150,
+    "wateringPoints": 15,
+    "fertilizingPoints": 15,
+    "pruningPoints": 10
+  },
+  "family:asparagaceae": {
+    "wateringFrequency": 15,
+    "fertilizingFrequency": 50,
+    "pruningFrequency": 365,
+    "wateringPoints": 10,
+    "fertilizingPoints": 12,
+    "pruningPoints": 5
+  },
+  "family:fabaceae": {
+    "wateringFrequency": 7,
+    "fertilizingFrequency": 60,
+    "pruningFrequency": 45,
+    "wateringPoints": 12,
+    "fertilizingPoints": 10,
+    "pruningPoints": 25
+  },
+  "family:asteraceae": {
+    "wateringFrequency": 4,
+    "fertilizingFrequency": 21,
+    "pruningFrequency": 30,
+    "wateringPoints": 15,
+    "fertilizingPoints": 20,
+    "pruningPoints": 10
+  }
+}

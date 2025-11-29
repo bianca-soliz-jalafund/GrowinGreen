@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1022240248568",
+    "project_id": "degree-project-bianca",
+    "storage_bucket": "degree-project-bianca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1022240248568:android:87105c528d51321b17e10d",
+        "android_client_info": {
+          "package_name": "com.example.degreeproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmzYfhaBIgpHHgnR_PNACk327aoulQ-Ac"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1022240248568:android:b1b94a9216416a4017e10d",
+        "android_client_info": {
+          "package_name": "com.example.finalproyect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmzYfhaBIgpHHgnR_PNACk327aoulQ-Ac"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
